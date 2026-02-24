@@ -1,0 +1,60 @@
+### 1. Cadastrar um novo ativo (Ação)
+POST http://localhost:8080/investments
+Content-Type: application/json
+
+{
+  "type": "ACAO",
+  "symbol": "BBAS3",
+  "quantity": 100,
+  "purchasePrice": 19.68,
+  "purchaseDate": "2025-07-31"
+}
+
+###
+
+### 1.1 Cadastrar um novo ativo (Criptomoeda)
+POST http://localhost:8080/investments
+Content-Type: application/json
+
+{
+  "type": "CRIPTO",
+  "symbol": "BTC",
+  "quantity": 2,
+  "purchasePrice": 350000.00,
+  "purchaseDate": "2026-02-20"
+}
+
+###
+
+### 2. Listar todos os ativos da carteira
+GET http://localhost:8080/investments
+
+###
+
+### 3. Filtrar ativos por tipo
+GET http://localhost:8080/investments?type=CRIPTO
+
+###
+
+### 4. Atualizar um ativo (Neste exemplo, atualizando o ID 1)
+# Obs: Verifique qual ID foi gerado no banco antes de rodar este teste
+PUT http://localhost:8080/investments/1
+Content-Type: application/json
+
+{
+  "type": "ACAO",
+  "symbol": "BBAS3",
+  "quantity": 150,
+  "purchasePrice": 21.50,
+  "purchaseDate": "2025-07-31"
+}
+
+###
+
+### 6. Resumo da carteira (Total investido e divisão por tipo)
+GET http://localhost:8080/investments/summary
+
+###
+
+### 5. Remover um ativo da carteira (Deletando o ID 1)
+DELETE http://localhost:8080/investments/1

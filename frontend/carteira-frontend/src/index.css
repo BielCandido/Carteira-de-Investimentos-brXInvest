@@ -1,0 +1,19 @@
+/* Reseta as margens e garante que o corpo da página ocupe tudo */
+:root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+body {
+    margin: 0;
+    display: block; /* Remove o flex default do Vite */
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+#root {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
