@@ -66,7 +66,7 @@ cd frontend
 npm install
 npm run dev
 ```
-A interface gráfica da aplicação abrirá automaticamente no seu navegador padrão, acessível no endereço `http://localhost:3000`.
+A interface gráfica da aplicação abrirá automaticamente no seu navegador padrão
 
 ## Estrutura do Repositório
 
